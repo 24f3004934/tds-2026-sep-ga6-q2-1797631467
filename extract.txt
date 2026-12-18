@@ -1,0 +1,5 @@
+Automated script instructions:
+1. Open the dynamic chart link.
+2. Parse the SVG / DOM elements containing dates and corresponding revenue values.
+3. Map date codes to integer revenue values.
+4. Submit via API or GitHub commit containing report.json.
